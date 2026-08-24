@@ -1,0 +1,140 @@
+/* ===========================
+   Glass Card Hover
+=========================== */
+
+.glass-card{
+
+    transition:0.4s;
+
+}
+
+.glass-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 0 30px #00D4FF;
+
+}
+/* ===========================
+   Particle Background
+=========================== */
+
+#tsparticles{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    z-index:-1;
+}
+
+/* ===========================
+   Floating Animation
+=========================== */
+
+@keyframes float{
+
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-18px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+
+}
+
+.animate-float{
+
+    animation:float 4s ease-in-out infinite;
+
+}
+/* ===========================
+Scrollbar
+=========================== */
+
+::-webkit-scrollbar{
+width:8px;
+}
+
+::-webkit-scrollbar-track{
+background:#000;
+}
+
+::-webkit-scrollbar-thumb{
+background:#00D4FF;
+border-radius:10px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+background:#00ffff;
+}
+
+/* ===========================
+Selection Color
+=========================== */
+
+::selection{
+background:#00D4FF;
+color:#000;
+}
+
+/* ===========================
+Glass Effect
+=========================== */
+
+.glass{
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(20px);
+border:1px solid rgba(255,255,255,0.1);
+}
+
+/* ===========================
+Hover Glow
+=========================== */
+
+.glow:hover{
+box-shadow:0 0 40px #00D4FF;
+}
+/* ==========================================
+Loading Screen
+========================================== */
+
+#loader{
+
+transition:0.5s;
+
+}
+/* ==========================================
+Custom Cursor
+========================================== */
+
+#cursor{
+
+position:fixed;
+
+width:25px;
+
+height:25px;
+
+background:#00D4FF;
+
+border-radius:50%;
+
+pointer-events:none;
+
+mix-blend-mode:screen;
+
+filter:blur(8px);
+
+z-index:99999;
+
+transform:translate(-50%,-50%);
+
+transition:.08s;
+
+}
